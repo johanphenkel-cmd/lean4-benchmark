@@ -23,6 +23,7 @@ where
 
 def runBenchmark (algorithm : Array Nat → IO (Array Nat)) (n runs : Nat) (arrgen : Nat → Array Nat): IO Unit := do
   let arr := arrgen n
+  discard <| algorithm arr --warmup
   IO.println s!"  Doing {runs} runs on {n} elements:"
   IO.print "  "
   let mut results : Array Nat := Array.emptyWithCapacity runs
