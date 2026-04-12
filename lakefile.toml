@@ -18,3 +18,8 @@ rev = "main"
 name = "myMergesort"
 git = "https://github.com/normalifelias/lean4-mergesort.git"
 rev = "main"
+
+[[require]]
+name = "Quicksort"
+git = "https://github.com/normalifelias/lean4-quicksort.git"
+rev = "main"
