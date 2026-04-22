@@ -1,7 +1,15 @@
 import Lean4Benchmark
 
+def qsortIO (arr: Array Nat) : IO (Array Nat) := do
+ return arr.qsort
+
+
 def main : IO Unit := do
-benchmarkSuite quicksortIO 400000 5
+IO.println "ourQuicksort"
+benchmarkSuite quicksortIO 600000 10
+IO.println "\nqsort"
+benchmarkSuite qsortIO 600000 10
+
 /-
   IO.println "Starting benchmark...\n\n\n\n\n"
 

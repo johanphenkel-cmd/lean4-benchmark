@@ -49,8 +49,6 @@ def runBenchmark (algorithm : Array Nat → IO (Array Nat)) (n runs : Nat) (arrg
 
 
 def benchmarkSuite (algorithm : Array Nat → IO (Array Nat)) (n runs : Nat) : IO Unit := do
-  IO.println "Starting benchmark...\n\n\n\n\n"
-
   IO.println "\n  SHUFFLED RANGE"
   runBenchmark algorithm n runs (Array.range ·) true
   IO.println "\n  ASC Range"
@@ -58,4 +56,4 @@ def benchmarkSuite (algorithm : Array Nat → IO (Array Nat)) (n runs : Nat) : I
   IO.println "\n  DSC Range"
   runBenchmark algorithm n runs (fun x => (Array.range x).reverse) false
   IO.println "\n  SAME VALUE"
-  runBenchmark algorithm n runs (Array.replicate · 42) true
+  runBenchmark algorithm n runs (Array.replicate · 42) false
