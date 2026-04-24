@@ -1,11 +1,11 @@
-{"version": "1.1.0",
+{"version": "1.2.0",
  "packagesDir": ".lake/packages",
  "packages":
  [{"url": "https://github.com/normalifelias/lean4-quicksort.git",
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "e2ce39914b55d922579ba44b2bf1b3612cc5bcfa",
+   "rev": "c6bfe6e79f881b0eb9bdf9a92d2303a6c0047a6d",
    "name": "Quicksort",
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
@@ -32,4 +32,5 @@
    "inherited": false,
    "configFile": "lakefile.toml"}],
  "name": "«lean4-benchmark»",
- "lakeDir": ".lake"}
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

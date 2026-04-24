@@ -12,8 +12,8 @@ def myHeapSortIO [Inhabited α] (lt : α → α → Bool) (xs : Array α) : IO (
   return myHeapSort xs lt
 
 @[noinline]
-def quicksortIO [Ord α] (xs : Array α) : IO (Array α) := do
-  return quicksort2 xs
+def quicksortIO [Ord α] [ToString α] (xs : Array α) : IO (Array α) := do
+  return xs.quicksort2
 
 private def shuffleIt {α : Type u} (xs : Array α) (gen : StdGen) : Array α :=
   go xs gen 0
